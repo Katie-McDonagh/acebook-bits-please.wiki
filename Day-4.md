@@ -1,4 +1,4 @@
-Friday was the second day of the second sprint, Ant and Al aimed to finish the features, whilst Bene and I took care of the users. We got off to a flying start that morning, everything was set up for us to go, Heroku was up and running, RSpec was green and Travis was behaving itself, we knew it was going to be a very productive end to the week. 
+Friday was the second day of the second sprint, Ant and Al aimed to finish the posts, whilst Bene and I took care of the users. We got off to a flying start that morning, everything was set up for us to go, Heroku was up and running, RSpec was green and Travis was behaving itself, we knew it was going to be a very productive end to the week. 
 
 In the morning stand up we reflected on the sprint aims and realised we had estimated the amount of time needed to make these features well, and felt confident in being able to get them finished by the end of the day.
 
