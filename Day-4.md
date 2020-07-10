@@ -5,16 +5,16 @@ In the morning stand up we reflected on the sprint aims and realised we had esti
 After our morning stand up we got straight into pairing for the day, sticking to our usual routine of a check in before lunch and retro at the end of the day.
 
 Posts to do list:
-link user table with posts table
-Display user first name above posts
-Place checks/blocks/errors in posts to make sure only the posts owner can edit/delete them.
+* link user table with posts table
+* Display user first name above posts
+* Place checks/blocks/errors in posts to make sure only the posts owner can edit/delete them.
 
 Users to do list:
 
-re route log in to posts wall and remove /user page
-Change welcome message on posts page
-More friendly usability for users (create placeholder in posts form, change welcome message, place error/checks for empty posts
-Implement block to stop user from viewing posts if not logged in
+* re route log in to posts wall and remove /user page
+* Change welcome message on posts page
+* More friendly usability for users (create placeholder in posts form, change welcome message, place error/checks for empty posts
+* Implement block to stop user from viewing posts if not logged in
 
 As Today was the first day I worked on the user feature, Bene and I spent the first hour of our morning paring session knowledge sharing: going through the code we had separately written in the past couple of days to make sure we where both up to speed was essential to moving the project forward. 
 
